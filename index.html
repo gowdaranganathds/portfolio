@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ranganath D S Gowda · Portfolio</title>
+<meta name="description" content="Portfolio of Ranganath D S Gowda, Computer Science and Engineering student at Malnad College of Engineering, Hassan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f5f7fa;--surface:#fff;--ink:#10213a;--muted:#55627a;--navy:#004a99;--amber:#d98a00;--line:#d5dce8;--tint:#e6eefa;
+--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0c1626;--surface:#13233a;--ink:#e8eef8;--muted:#9fb0c9;--navy:#6aa9ff;--amber:#f5b942;--line:#25395a;--tint:#16294a}}
+:root[data-theme="dark"]{--paper:#0c1626;--surface:#13233a;--ink:#e8eef8;--muted:#9fb0c9;--navy:#6aa9ff;--amber:#f5b942;--line:#25395a;--tint:#16294a}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px}
+nav b{font:700 1.05rem var(--head)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--navy)}
+@media(max-width:620px){nav ul{gap:14px;font-size:.85rem}nav b{display:none}}
+.hero{position:relative;overflow:hidden;padding:84px 0 70px;border-bottom:1px solid var(--line)}
+.hero svg{position:absolute;left:0;top:50%;width:100%;height:220px;transform:translateY(-50%);opacity:.55;pointer-events:none}
+.hero path{fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 3.2s ease-out .2s forwards}
+.hero path.spike{stroke:var(--amber);stroke-width:3}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .wrap{position:relative}
+.hero h1{font:800 clamp(2.6rem,8vw,5.6rem)/.98 var(--head);letter-spacing:-.02em;margin:0 0 20px;color:var(--navy)}
+.hero p.lead{max-width:34rem;font-size:1.2rem;margin:0 0 28px;background:var(--paper);padding:2px 0}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:2px solid var(--navy)}
+.btn.p{background:var(--navy);color:var(--paper)}.btn.s{background:var(--paper);color:var(--navy)}
+.btn:hover{transform:translateY(-2px)}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,4vw,2.3rem)/1.15 var(--head);margin:0 0 32px;letter-spacing:-.01em}
+h3{font:700 1.35rem/1.25 var(--head);margin:0}
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.card.hw{border-top:5px solid var(--amber)}.card.sw{border-top:5px solid var(--navy)}
+.meta{color:var(--muted);font-size:.9rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:auto 0 0;padding:0;list-style:none}
+.tags li{background:var(--tint);color:var(--navy);padding:3px 11px;border-radius:99px;font-size:.85rem;font-weight:500}
+.card p{margin:0}
+dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:14px 24px}
+dt{font-weight:600;color:var(--navy)}dd{margin:0}
+@media(max-width:620px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}}
+.row{display:grid;grid-template-columns:190px 1fr;gap:6px 28px;margin-bottom:28px}
+.row .meta{padding-top:4px}.row p{margin:6px 0 0;max-width:60ch}
+@media(max-width:620px){.row{grid-template-columns:1fr}}
+.course{columns:3 200px;column-gap:28px;margin:0;padding-left:20px}
+.course li{margin-bottom:6px}
+.contact a.big{font:700 clamp(1.3rem,4vw,2.1rem) var(--head);color:var(--navy);word-break:break-all}
+.contact ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:6px}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.hero path{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>RDS Gowda</b>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#activities">Activities</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero">
+<svg viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 110 L60 108 L120 112 L180 106 L240 114 L300 109 L360 111 L420 107 L480 113 L540 110 L600 108 L650 112 L690 110"/>
+<path class="spike" d="M690 110 L710 20 L730 205 L750 60 L772 160 L795 100 L820 118 L860 110"/>
+<path d="M860 110 L920 112 L980 108 L1040 113 L1100 109 L1200 111"/>
+</svg>
+<div class="wrap">
+<h1>Ranganath<br>D S Gowda</h1>
+<p class="lead">Computer Science and Engineering student who builds web platforms and IoT systems that solve real problems for people.</p>
+<div class="btns"><a class="btn p" href="assets/Ranganath_DS_Gowda_Resume.pdf" download>Download resume</a><a class="btn s" href="#projects">See my projects</a></div>
+</div>
+</header>
+
+<main>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj">
+<article class="card sw">
+<div><h3>Campus Trade Hub</h3><span class="meta">Web platform · April 2025</span></div>
+<p>A secure, campus-only platform where students buy and sell items, share academic resources and offer services. It uses verified student sign-in, categorized listings, shared study material and real-time in-app chat.</p>
+<p>The goal: make campus communication safer and encourage students to reuse resources.</p>
+<ul class="tags"><li>React.js</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>AWS</li></ul>
+</article>
+<article class="card hw">
+<div><h3>Health Saving Chip</h3><span class="meta">IoT project · October 2025</span></div>
+<p>An accident detection system that alerts the police, ambulance, fire service and the user’s emergency contacts when a road accident happens.</p>
+<p>A gyro sensor detects the crash and a GSM module sends the alerts. The Arduino build also includes a camera, relay module and alcohol sensor for safety monitoring and fast response.</p>
+<ul class="tags"><li>Arduino</li><li>Gyro sensor</li><li>GSM module</li><li>Camera</li><li>Relay module</li><li>Alcohol sensor</li></ul>
+</article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Python, C, SQL</dd>
+<dt>Data</dt><dd>MySQL, MongoDB, Firebase</dd>
+<dt>Tools</dt><dd>Figma, Git, MS Excel, MS PowerPoint, Canva</dd>
+<dt>Certification</dt><dd>Social Networks and Soft Skill Developments</dd>
+</dl>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="row"><span class="meta">Aug 2022 – May 2026</span>
+<div><h3>Bachelor of Engineering, Computer Science and Engineering</h3><p>Malnad College of Engineering, Hassan</p></div></div>
+<h3 style="margin-bottom:14px;font-size:1.1rem">Coursework</h3>
+<ul class="course"><li>Data Structures &amp; Algorithms</li><li>Design &amp; Analysis of Algorithms</li><li>Object Oriented Programming</li><li>Database Management System</li><li>Operating System</li><li>Web Development</li><li>Information Systems and Storage</li><li>Computer Networks</li><li>Artificial Intelligence</li><li>UNIX</li><li>Machine Learning</li><li>Data Science</li></ul>
+</div></section>
+
+<section id="activities"><div class="wrap">
+<h2>Beyond the classroom</h2>
+<div class="row"><span class="meta">2022 – 2026</span>
+<div><h3>NSS volunteer</h3><p>National Service Scheme volunteering built my discipline, teamwork and spirit of social service.</p></div></div>
+<div class="row"><span class="meta">Aug 2024 – Nov 2025</span>
+<div><h3>VTU Tug of War player</h3><p>Represented my team and college at Zonal and State events. The sport taught me teamwork, endurance and the determination to win as one team.</p></div></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<a class="big" href="mailto:ranganathdsgowda19dec@gmail.com">ranganathdsgowda19dec@gmail.com</a>
+<ul><li>Phone: <a href="tel:+918660883909">+91 8660883909</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Ranganath D S Gowda</a></li></ul>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Ranganath D S Gowda</div></footer>
+</body>
+</html>
